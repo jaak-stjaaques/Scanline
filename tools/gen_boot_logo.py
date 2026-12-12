@@ -3,7 +3,7 @@
 """Draw SCANLINE's boot logo and pack it into a small RGB565 run-length bitmap: assets/scanline-boot.png
 (240 x 240), assets/logo.png (480 x 480) and firmware/gen/scanline_boot_logo.h (what the firmware draws).
 
-The logo, in the classic look: black; on top, small and grey, CLASSIC SERIES and the number; a table of 64 waves drawn
+The logo, in the classic look: black; a thin line on top; a table of 64 waves drawn
 as thin scan lines, one of them red (the wave a note is on); register marks at its corners; under it SCANLINE in
 spaced capitals and WAVETABLE SYNTHESIZER in small ones. The firmware writes the version under it (lk_footer)."""
 
@@ -53,9 +53,6 @@ def spaced_width(s, font, track):
     return sum(d.textlength(ch, font=font) + track for ch in s) - track
 
 
-spaced(12 * S, 10 * S, "CLASSIC SERIES", tiny, DIM, 1.2 * S)
-w = spaced_width("01", tiny, 1.2 * S)
-spaced(228 * S - w, 10 * S, "01", tiny, SIGNAL, 1.2 * S)
 spaced(12 * S, 176 * S, "SCANLINE", title, INK, 4.6 * S)
 spaced(13 * S, 206 * S, "WAVETABLE SYNTHESIZER", tiny, DIM, 1.2 * S)
 image = big.resize((240, 240), Image.LANCZOS)
