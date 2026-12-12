@@ -2,7 +2,7 @@
 
 ## The idea in one minute
 
-<p align="center"><img src="screenshots/boot.png" width="320" alt="The boot screen: CLASSIC SERIES 01 on top; a table of 64 waves drawn as thin grey scan lines, one of them red, register marks at its corners; SCANLINE, WAVETABLE SYNTHESIZER"></p>
+<p align="center"><img src="screenshots/boot.png" width="320" alt="The boot screen: a thin line on top; a table of 64 waves drawn as thin grey scan lines, one of them red, register marks at its corners; SCANLINE, WAVETABLE SYNTHESIZER"></p>
 
 A **wavetable** is a row of short waves, 64 of them, each a little different from the one before: a few harmonics at
 the top of the table, a bright buzz at the bottom. SCANLINE plays a note on one of those waves and then **scans**:

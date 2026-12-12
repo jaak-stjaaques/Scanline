@@ -32,7 +32,7 @@ wave, **in steps you can hear**: a sound that changes as it plays, with that gra
 
 [Read the operator manual](docs/OPERATOR-MANUAL.md) · [Credits and licenses](LICENSING.md) · [Changelog](CHANGELOG.md)
 
-**Version 0.0.1** builds as `scanline_0.0.1.fwsc` (on the `build` branch; a tagged release: `scanline-0.0.1.fwsc`).
+**Version 0.0.2** builds as `scanline_0.0.2.fwsc` (on the `build` branch; a tagged release: `scanline-0.0.2.fwsc`).
 The host tests and the sound check pass.
 
 ## Build

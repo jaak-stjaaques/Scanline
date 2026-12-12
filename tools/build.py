@@ -63,7 +63,7 @@ SCREEN_NAME = "SCANLINE"              # the update loader's screen (FM-1, ldr_sc
 SCREEN_COLOUR = 0xF9C3              # the signal red, #FF3B1F
 FM1_PRODUCT = "FM-1_603817"         # SCANLINE keeps this identity across releases
 PRODUCT = FM1_PRODUCT
-VERSION = "0.0.1"                   # APP_VER (a release build: --release X.Y)
+VERSION = "0.0.2"                   # APP_VER (a release build: --release X.Y)
 # SCANLINE's versions count up in the last place: 0.0.1, 0.0.2 ... The `build` branch keeps scanline_VERSION.fwsc.
 
 

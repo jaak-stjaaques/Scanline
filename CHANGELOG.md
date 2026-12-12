@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.2
+
+- The boot page no longer says CLASSIC SERIES 01 at the top: only the thin line is left above the table.
+
 ## 0.0.1
 
 The first SCANLINE, on Dinghy (taken from ORRERY 0.0.1's platform and pages): a wavetable synthesizer in the manner of
