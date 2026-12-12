@@ -1006,6 +1006,7 @@ static void draw_env_pic(void)
     uint32_t total = 4000u, atk = time_ms[atk_index()], held_until = 2400u;
     int64_t a = 0, f = (int64_t)1 << 24, sus = (int64_t)pat.v[PR_SUS] * (1 << 24) / 100;
     int32_t prev = base;
+    uint8_t peaked = 0;
     uint32_t dfall = fall_q24[dec_index()], rfall = fall_q24[rel_index()], ffall = fall_q24[fdecay_index()];
     uint32_t blocks = total * 2756u / 1000u / (uint32_t)W;   /* (blocks a pixel) */
     cv_rect(0, base, W, 1, LK_FAINT);
@@ -1015,6 +1016,7 @@ static void draw_env_pic(void)
         uint32_t t = (uint32_t)x * total / (uint32_t)W;
         for (uint32_t k = 0; k < blocks; k++) {
             if (t < atk && t < held_until) a = (int64_t)((t * 65536u / (atk ? atk : 1u)) << 8);
+            else if (!peaked && t < held_until) { a = (int64_t)1 << 24; peaked = 1; }
             else if (t < held_until) a = sus + (((a - sus) * dfall) >> 24);
             else a = (a * rfall) >> 24;
             f = (f * ffall) >> 24;
@@ -1026,7 +1028,7 @@ static void draw_env_pic(void)
     }
     lk_label(0, 0, "LOUDNESS", LK_DIM);
     if (pat.v[PR_FENV]) lk_label(72, 0, "FILTER", LK_SIGNAL);
-    lk_label(hx + 4, 0, "KEY UP", LK_FAINT);
+    lk_label(hx + 4, 0, "KEY UP", LK_DIM);
     lk_label_right(W, base + 4, "4 S", LK_FAINT);
     lk_pic_end();
 }
