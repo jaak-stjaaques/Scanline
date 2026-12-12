@@ -1,0 +1,12 @@
+{
+  "what": "A wavetable synth in the manner of the early 1980s digital synths. Every note starts on one of 64 waves and scans through the table in steps you can hear: a sound that changes as it plays, with a grainy 8-bit edge. Eight tables (HARMONICS, RESONANT, PULSE, VOICES, ORGAN, SYNC, BELLS, DIGITAL), a warm 4-pole filter, ADSR, reverb and echo, ARP and SEQ. The twist: draw your own wavetable by sweeping a knob. The first of a classic series, with a new minimal look.",
+  "kinds": [
+    "synth",
+    "wavetable"
+  ],
+  "play": "https://joakimeriksson.github.io/fm1-emu/",
+  "cheat": "https://github.com/jaak-stjaaques/Scanline/blob/main/docs/OPERATOR-MANUAL.md",
+  "image": "docs/fmhub-card.png",
+  "color": "#FF3B1F",
+  "sounds": "presets"
+}
