@@ -1,0 +1,73 @@
+# The screenshots of docs/screenshots and the hub card: tests/run_host.sh tests/scripts/shots.txt (SCANLINE)
+# boot 900, home 2600, wave 3300, filter 4000, draw 6100, home (YOURS) 8000, env 8400, fx 8800, lfo 9400, arp 10600,
+# seq (notes and motion) 15000, glo 15500, glo 2 15900
+# buttons: 0 OCT- 1 OCT+ 2 FX 3 SEL 4 ENV 5 LFO 6 EDIT 7 GLO 8 HOME 9 SAVE 10 ARP 11 SEQ 12 PLAY 13 REC
+# encoders: 0 SELECT 1 ALGORITHM 2..5 KNOB1..4 6 PRESETS
+# keys: bit 0 = F3; C4 = bit 7, E4 bit 11, G4 bit 14, C5 bit 19
+900 shot
+1000 keys 0x80
+1300 keys 0x4880
+2600 shot
+2700 btn 6
+3300 shot
+3400 keys 0
+3500 btn 6
+3600 keys 0x80
+4000 shot
+4100 keys 0
+# DRAW: turn PEN as the line runs down
+4200 btn 6
+4300 enc 2 3
+4700 enc 2 5
+5100 enc 2 7
+5500 enc 2 9
+5900 enc 2 -6
+6100 shot
+6300 enc 2 -8
+6700 enc 2 10
+7300 btn 8
+7400 keys 0x880
+8000 shot
+8050 keys 0
+8100 btn 4
+8400 shot
+8500 btn 2
+8800 shot
+8900 btn 5
+9000 btn 5
+9100 enc 4 10
+9400 shot
+9500 btn 10
+9600 btn 10
+9700 keys 0x84080
+10600 shot
+10700 keys 0
+10800 btn 10
+# SEQ: four notes and a rest, then PLAY and REC: CUTOFF turned on HOME
+10900 btn 13
+11000 keys 0x80
+11100 keys 0
+11200 keys 0x800
+11300 keys 0
+11400 keys 0x4000
+11500 keys 0
+11600 btn 3
+11700 keys 0x80000
+11800 keys 0
+11900 btn 13
+12000 btn 12
+12500 btn 13
+12600 btn 8
+12700 enc 5 -12
+13000 enc 5 16
+13400 enc 5 -8
+13800 btn 13
+13900 btn 11
+15000 shot
+15100 btn 12
+15200 btn 7
+15300 enc 4 1
+15500 shot
+15600 btn 7
+15900 shot
+16500 end

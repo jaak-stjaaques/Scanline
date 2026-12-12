@@ -1,0 +1,13 @@
+{
+  "what": "A clockwork solar system that plays itself. Up to five planets go round a sun; each rings its note as it passes in front of you. How long a planet takes to go round is its rhythm (orbits of 1/2 beat to 32 beats, or KEPLER, where the distance sets it), how far it is from the sun its note on the scale. When one planet overtakes another, both ring together and the sun glows (LINE UP). Nine systems (CLOCKWORK, LAPLACE, FIBONACCI, PRIMES, 3 AGAINST 4, OFFBEAT MOONS, SOLAR, KEPLER, GREAT YEAR); the keys play a comet of your own, or tune a planet. Phase distortion voices as on Casio's CZ synths, 8 waves; the scale comes last.",
+  "kinds": [
+    "synth",
+    "generative",
+    "experimental"
+  ],
+  "play": "https://joakimeriksson.github.io/fm1-emu/",
+  "cheat": "https://github.com/jaak-stjaaques/Orrery/blob/main/docs/OPERATOR-MANUAL.md",
+  "image": "docs/fmhub-card.png",
+  "color": "#E8B860",
+  "sounds": "presets"
+}
